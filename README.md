@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hey, I'm Madina 👋
 
-<!--
-**madina0511/madina0511** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full Stack Developer focused on building modern and scalable web applications.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+I work with both frontend and backend technologies to create responsive, user-friendly, and efficient web applications. I enjoy improving UI/UX and building real-world projects.
+
+---
+
+## 🧩 What I'm working with
+
+**Languages:** TypeScript, JavaScript  
+
+**Stack:** Next.js, React, Node.js, Express, NestJS, MongoDB  
+
+**Tools:** Git, Docker  
+
+---
+
+## 💼 Projects
+
+- [Kiddo](http://kiddo-baby.it.com) — Kids clothing marketplace (Next.js, NestJS, GraphQL, MongoDB)  
+- [Florance](http://www.florance.live) — Online flower store (React, Node.js, MongoDB)  
+- **TKTI (Contribution)** — University website  
+- **Ishgo (Contribution)** — Job listing platform (frontend)  
+
+---
+
+## 💼 Experience
+
+- Contributed to the frontend development of a job listing platform  
+- Worked on UI and responsiveness for a university website  
+
+---
+
+## 📫 Links
+
+- Telegram: https://t.me/@madina_230525 
+- Email: burievam@yahoo.com  
